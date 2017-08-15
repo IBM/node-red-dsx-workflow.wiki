@@ -46,7 +46,7 @@ From this journey, the developers will learn how to -
 
 # Flow
 
-![](https://github.com/IBM/watson-document-classifier/blob/master/doc/source/images/architecture.png)
+![](https://github.com/IBM/node-red-dsx-workflow/blob/master/doc/source/images/architecture.png)
 
 * The documents that require analysis are stored in Bluemix Object Storage. 
 * The python code retrieves the document content from Object storage. 
