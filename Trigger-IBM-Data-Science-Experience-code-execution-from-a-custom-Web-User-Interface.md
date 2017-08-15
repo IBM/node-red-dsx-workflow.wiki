@@ -70,12 +70,13 @@ From this journey, the developers will learn how to -
 * [Analytics](https://developer.ibm.com/code/technologies/analytics/): Analytics delivers the value of data for the enterprise.
 
 # Blog
-Text classification is used to derive insights from unstructured text. The Natural Language Processing (NLP) toolkits that are currently available classify text based on the standard corpus of data that has been used to train the toolkit. In order to classify unstructured text in new domains, the toolkit has to be trained with new data so that the desired text classification is achieved. It is a common problem to find insufficient or no documents in new domains to train the toolkit. 
+The IBM Data Science Experience(DSX) is primarily used by Data Scientists. There is a need for a custom web user interface to demonstrate a complete end to end solution to the end users. 
 
-This journey demonstrates how Watson Natural Language Understanding(NLU) text classification output can be augmented to achieve desired text classification results using domain specific configuration files. The IBM Data Science Experience environment with the Python NLTK toolkit has been used to process the configuration file and augment the response from Watson NLU. 
+This journey shows how Node-RED can be used to build a complete end to end analytics solution with minimal programming effort. Node-RED is a tool for wiring together APIs and online services in new and interesting ways. The APIs and online services are available as nodes that can be wired to orchestrate a work flow. It is also a web server where the UI solution can be deployed. It has nodes that support integration with many database services, watson services and analytics services.
 
-As part of the journey code, the classification rules based on keyword tagging and regular expression tagging is available in the configuration file.  The configuration file is extensible enabling us  to add more domain specific classification rules with generic processing logic.
-View the entire [Augmented Classification of text with Watson Natural Language Understanding and IBM Data Science experience] (https://github.com/IBM/watson-document-classifier) Journey, including demos, code, and more!
+As part of the journey, Node-RED has been used to develop a custom web user interface and also orchestrate analytics workflow on DSX.
+
+View the entire [Orchestration of the analytics workflow in IBM Data Science Experience(DSX) using a custom web user-interface built with Node-RED] (https://github.com/IBM/node-red-dsx-workflow) Journey, including demos, code, and more! 
 
 # Links
 * [Node-RED](https://nodered.org/docs/): Node-RED is a programming tool for wiring together APIs and online services.
