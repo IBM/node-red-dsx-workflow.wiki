@@ -20,7 +20,7 @@ In such a scenario, the approach suggested in this journey uses Node-RED to prov
 
 # Author
 
-By [Balaji Kadambi](https://www.linkedin.com/in/balaji-kadambi-1519223),[Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari-b2352921/),[Vishal Chahal](https://www.linkedin.com/in/vishalchahal)
+By [Balaji Kadambi](https://www.linkedin.com/in/balaji-kadambi-1519223),[Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari-b2352921/),[Vishal Chahal](https://www.linkedin.com/in/vishalchahal),[Manjula Hosurmath](https://www.linkedin.com/in/manjula-g-hosurmath-0b47031)
 
 # Code
 
