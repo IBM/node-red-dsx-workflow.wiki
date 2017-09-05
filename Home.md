@@ -20,7 +20,7 @@ In such a scenario, the approach suggested in this journey uses Node-RED to prov
 
 # Author
 
-By [Balaji Kadambi](https://developer.ibm.com/code/advocates/balaji-kadambi/),[Shikha Maheshwari],[Vishal Chahal](https://developer.ibm.com/code/advocates/vishal-chahal/)
+By [Balaji Kadambi](https://www.linkedin.com/in/balaji-kadambi-1519223),[Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari-b2352921/),[Vishal Chahal](https://www.linkedin.com/in/vishalchahal)
 
 # Code
 
@@ -70,11 +70,9 @@ From this journey, the developers will learn how to -
 * [Analytics](https://developer.ibm.com/code/technologies/analytics/): Analytics delivers the value of data for the enterprise.
 
 # Blog
-The IBM Data Science Experience(DSX) is primarily used by Data Scientists. There is a need for a custom web user interface to demonstrate a complete end to end solution to the end users. 
+IBM Data Science Experience can be used to analyze data using Jupyter notebooks. There is no mechanism exposed by Data Science Experience to trigger execution of the notebook cells from outside. If this capability is added, we can build a complete end to end analytics solution using IBM Data Science Experience. Node-RED - a tool for wiring together APIs and online services can be used to build a complete end to end analytics solution with IBM Data Science Experience with minimal programming effort. The APIs and online services are available as nodes in Node-RED that can be wired to orchestrate a work flow. It is also a web server where the UI solution can be deployed. 
 
-This journey shows how Node-RED can be used to build a complete end to end analytics solution with minimal programming effort. Node-RED is a tool for wiring together APIs and online services in new and interesting ways. The APIs and online services are available as nodes that can be wired to orchestrate a work flow. It is also a web server where the UI solution can be deployed. It has nodes that support integration with many database services, watson services and analytics services.
-
-As part of the journey, Node-RED has been used to develop a custom web user interface and also orchestrate analytics workflow on DSX.
+This journey demonstrates the development of both a custom web user interface and integration with DSX to orchestrate an analytics workflow with Node-RED with minimal effort.
 
 View the entire [Orchestration of the analytics workflow in IBM Data Science Experience(DSX) using a custom web user-interface built with Node-RED] (https://github.com/IBM/node-red-dsx-workflow) Journey, including demos, code, and more! 
 
