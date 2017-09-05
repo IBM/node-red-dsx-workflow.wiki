@@ -72,7 +72,7 @@ From this journey, the developers will learn how to -
 # Blog
 IBM Data Science Experience can be used to analyze data using Jupyter notebooks. There is no mechanism exposed by Data Science Experience to trigger execution of the notebook cells from outside. If this capability is added, we can build a complete end to end analytics solution using IBM Data Science Experience. Node-RED - a tool for wiring together APIs and online services can be used to build a complete end to end analytics solution with IBM Data Science Experience with minimal programming effort. The APIs and online services are available as nodes in Node-RED that can be wired to orchestrate a work flow. It is also a web server where the UI solution can be deployed. 
 
-This journey demonstrates the development of both a custom web user interface and integration with DSX to orchestrate an analytics workflow with Node-RED with minimal effort.
+This journey demonstrates the development of both a custom web user interface, and integration with DSX to orchestrate an analytics workflow with Node-RED.
 
 View the entire [Orchestration of the analytics workflow in IBM Data Science Experience(DSX) using a custom web user-interface built with Node-RED] (https://github.com/IBM/node-red-dsx-workflow) Journey, including demos, code, and more! 
 
