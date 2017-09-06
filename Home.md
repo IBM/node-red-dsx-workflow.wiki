@@ -6,7 +6,7 @@ Engineering Insights: Leverage IBM Watson and IBM Enterprise Cloud to deliver br
 Orchestration of IBM Data Science Experience(DSX) workflows using Node-RED
 
 # Short Description
-Node-RED is used to trigger analytics workflow on IBM Data Science Experience(DSX). A Web User Interface is rendered using Node-RED providing an user interface that trigger analytics workflow on IBM Data Science Experience(DSX).
+A complete analytics solution with a custom web user interface using IBM Data Science Experience has been built using Node-RED. Node-RED is used to trigger analytics workflow on IBM Data Science Experience(DSX), and render a custom web user interface.
 
 
 # Offering Type
