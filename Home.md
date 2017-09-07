@@ -38,11 +38,11 @@ N/A
 
 In this journey, we show you how to use Node-RED to develop a solution that can help trigger IBM Data Science Experience workflows from a web user interface.
 
-From this journey, the developers will learn how to - 
-•	Develop on Data Science Experience using Python Pandas to derive insights on the data.
-•	Develop a web user interface using Node-RED. 
-•	Trigger execution of Jupyter notebooks code in Data Science Experience using Node-RED.
-•	Develop Web UI on Node-RED.
+From this journey, the developers will learn how to:
+ * Develop on Data Science Experience using Python Pandas to derive insights on the data.
+ * Develop a web user interface using Node-RED. 
+ * Trigger execution of Jupyter notebooks code in Data Science Experience using Node-RED.
+ * Develop Web UI on Node-RED.
 
 # Flow
 
