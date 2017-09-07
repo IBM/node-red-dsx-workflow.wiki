@@ -49,10 +49,10 @@ From this journey, the developers will learn how to:
 ![](https://github.com/IBM/node-red-dsx-workflow/blob/master/doc/source/images/architecture.png)
 
 * The documents that require analysis are stored in Bluemix Object Storage. 
-* The python code retrieves the document content from Object storage. 
+* The Python code on DSX Jupyter notebook retrieves the document content from Object storage. 
 * An event is triggered from the Web UI.
-* The event is sent to the python code using web sockets.
-* After the python code is executed on DSX, the response is sent to the websocket.
+* The event is sent to the Python code using web sockets.
+* After the Python code is executed on DSX, the response is sent to the websocket.
 * The UI reads the response on the websocket and displays the results.
 
 # Included components
