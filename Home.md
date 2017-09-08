@@ -6,8 +6,7 @@ Engineering Insights: Leverage IBM Watson and IBM Enterprise Cloud to deliver br
 Orchestration of IBM Data Science Experience(DSX) workflows using Node-RED
 
 # Short Description
-A complete analytics solution with a custom web user interface using IBM Data Science Experience has been built using Node-RED. Node-RED is used to trigger analytics workflow on IBM Data Science Experience(DSX), and render a custom web user interface.
-
+A complete analytics solution with a custom web user interface using IBM Data Science Experience and Node-RED. 
 
 # Offering Type
 
@@ -15,8 +14,8 @@ Cognitive
 
 # Introduction
 
-The Data Science Experience (DSX) is designed to be used by Data Scientists.  It cannot be used to demonstrate the complete solution with an user interface.
-In such a scenario, the approach suggested in this journey uses Node-RED to provide a user interface and help trigger DSX code execution from a web user interface. This gives a complete end to end solution view to the business users and helps appreciate the solution better.
+IBM Data Science Experience(DSX) can be used to analyze data using Jupyter notebooks. There is no mechanism exposed by Data Science Experience to trigger execution of the notebook cells from outside. If this capability is added, it is possible to build a complete end to end analytics solution using IBM Data Science Experience that can be demonstrated to business users.
+This journey suggests an approach using Node-RED to provide an user interface and help trigger DSX code execution from a custom web user interface. The complete end to end solution view will help business users appreciate the solution as well as provide feedback.
 
 # Author
 
@@ -36,7 +35,7 @@ N/A
 
 # Overview
 
-In this journey, we show you how to use Node-RED to develop a solution that can help trigger IBM Data Science Experience workflows from a web user interface.
+In this journey, we show you how to use Node-RED to develop a solution that can help trigger IBM Data Science Experience workflows from a custom web user interface.
 
 From this journey, the developers will learn how to:
  * Develop on Data Science Experience using Python Pandas to derive insights on the data.
