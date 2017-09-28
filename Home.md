@@ -71,16 +71,16 @@ From this journey, the developers will learn how to:
 # Blog
 ### Title: Demonstrate the power of data science to business users
 
-Data scientists work on data, build analytical models that provide actionable insights that enables businesses to make strategic decisions. 
+Data scientists work on data and build analytical models that provide actionable insights that enable businesses to make strategic decisions. 
 
 The benefits of the insights can be seen everywhere:
- - Analyze shopping trends in the online retail business and provide buying recommendations.
- - Risk prediction in an insurance business. 
- - Asset health monitoring and predicting equipment failures in the manufacturing plant. 
+ - Analysis of shopping trends in the online retail business and recommend products to users.
+ - Predict risk in an insurance business. 
+ - Monitor asset health and predict equipment failures in the manufacturing plant. 
 
 The list of benefits from the insights is endless.
 
-A data science project requires continous feedback from domain experts for success. Customers understand this and want to actively work and collaborate with the data scientist to provide feedback on the insights generated. For this to happen,the data scientist needs to provide a complete solution view with visualization at every stage to solicit meaningful feedback.
+A data science project requires continuous feedback from domain experts for success. Customers understand this and want to actively work and collaborate with the data scientist to provide feedback on the insights generated. For this to happen,the data scientist needs to provide a complete solution view with visualization at every stage to solicit meaningful feedback.
 
 The analytics tools like Jupyter notebooks provides a data scientist a development environment to build models but does not provide support to demonstrate the complete solution with visualization. This journey bridges the gap between data scientists and the business community. This developer journey shows you how to build a web user-interface using Node-RED, and trigger analytics workflow in Jupyter notebooks hosted on IBM Data Science Experience with minimal programming.
 
