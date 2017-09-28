@@ -69,7 +69,8 @@ From this journey, the developers will learn how to:
 * [Analytics](https://developer.ibm.com/code/technologies/analytics/): Analytics delivers the value of data for the enterprise.
 
 # Blog
-Data scientists work on data, build analytical models that provide actionable insights that enables businesses to make strategic decisions. The benefits of the insights can be seen everywhere:
+Data scientists work on data, build analytical models that provide actionable insights that enables businesses to make strategic decisions. 
+The benefits of the insights can be seen everywhere:
  - Analyze shopping trends in the online retail business and provide buying recommendations.
  - Risk prediction in an insurance business. 
  - Asset health monitoring and predicting equipment failures in the manufacturing plant. 
