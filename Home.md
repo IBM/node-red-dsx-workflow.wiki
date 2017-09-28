@@ -69,11 +69,18 @@ From this journey, the developers will learn how to:
 * [Analytics](https://developer.ibm.com/code/technologies/analytics/): Analytics delivers the value of data for the enterprise.
 
 # Blog
-IBM Data Science Experience can be used to analyze data using Jupyter notebooks. There is no mechanism exposed by Data Science Experience to trigger execution of the notebook cells from outside. If this capability is added, we can build a complete end to end analytics solution using IBM Data Science Experience. Node-RED - a tool for wiring together APIs and online services can be used to build a complete end to end analytics solution with IBM Data Science Experience with minimal programming effort. The APIs and online services are available as nodes in Node-RED that can be wired to orchestrate a work flow. It is also a web server where the UI solution can be deployed. 
+Data scientists work on data, build analytical models that provide actionable insights that enables businesses to make strategic decisions. The benefits of the insights can be seen everywhere:
+ - Analyze shopping trends in the online retail business and provide buying recommendations.
+ - Risk prediction in an insurance business. 
+ - Asset health monitoring and predicting equipment failures in the manufacturing plant. 
 
-This journey demonstrates the development of both a custom web user interface, and integration with DSX to orchestrate an analytics workflow with Node-RED.
+The list of benefits from the insights is endless.
 
-View the entire [Orchestration of the analytics workflow in IBM Data Science Experience(DSX) using a custom web user-interface built with Node-RED] (https://github.com/IBM/node-red-dsx-workflow) Journey, including demos, code, and more! 
+A data science project requires continous feedback from domain experts for success. Customers understand this and want to actively work and collaborate with the data scientist to provide feedback on the insights generated. For this to happen,the data scientist needs to provide a complete solution view with visualization at every stage to solicit meaningful feedback.
+
+The analytics tools like Jupyter notebooks provides a data scientist a development environment to build models but does not provide support to demonstrate the complete solution with visualization. This journey bridges the gap between data scientists and the business community. This developer journey shows you how to build a web user-interface using Node-RED, and trigger analytics workflow in Jupyter notebooks hosted on IBM Data Science Experience with minimal programming.
+
+View the entire [Orchestration of the analytics workflow in IBM Data Science Experience(DSX) using a custom web user-interface built with Node-RED] (https://github.com/IBM/node-red-dsx-workflow) Journey, including demos, code, and more!
 
 # Links
 * [Node-RED](https://nodered.org/docs/): Node-RED is a programming tool for wiring together APIs and online services.
