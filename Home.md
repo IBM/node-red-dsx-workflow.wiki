@@ -91,4 +91,4 @@ View the entire [Orchestration of the analytics workflow in IBM Data Science Exp
 * [Websocket](https://www.websocket.org/: Information and documentation on HTML5 websockets.
 * [Python Websocket Client](https://pypi.python.org/pypi/websocket-client): A websocket client for Python.
 * [3 Biggest Challenges of a Data Scientist](http://www.kdnuggets.com/2016/02/clicdata-3-biggest-challenges-data-scientist.html)
-* [A day in the life od a Data Scientist](http://online.rutgers.edu/resources/articles/a-day-in-the-life-of-a-data-scientist/?program=mi)
+* [A day in the life of a Data Scientist](http://online.rutgers.edu/resources/articles/a-day-in-the-life-of-a-data-scientist/?program=mi)
