@@ -80,9 +80,9 @@ The benefits of the insights can be seen everywhere:
 
 The list of benefits from the insights is endless.
 
-A data science project requires continuous feedback from domain experts for success. Customers understand this and want to actively work and collaborate with the data scientist to provide feedback on the insights generated. For this to happen,the data scientist needs to provide a complete solution view with visualization at every stage to solicit meaningful feedback.
+A data science project requires continuous feedback from domain experts for success. Customers understand this and want to actively work and collaborate with the data scientist to provide feedback on the insights. For this to happen,the data scientist needs to provide a complete solution view with visualization at every stage to solicit meaningful feedback.
 
-The analytics tools like Jupyter notebooks provides a data scientist a development environment to build models but does not provide support to demonstrate the complete solution with visualization. This journey bridges the gap between data scientists and the business community. This developer journey shows you how to build a web user-interface using Node-RED, and trigger analytics workflow in Jupyter notebooks hosted on IBM Data Science Experience with minimal programming.
+The analytics tools like Jupyter notebooks provides a data scientist a development environment to build models but does not provide support to demonstrate the complete solution with visualization. This journey bridges the gap between data scientists and the business community. This developer journey shows you how to build a web user-interface using Node-RED, and trigger analytics workflow in Jupyter notebooks hosted on IBM Data Science Experience with minimal programming. The complete solution view can be demonstrated to business users at every milestone of the data science project.
 
 View the entire [Orchestration of the analytics workflow in IBM Data Science Experience(DSX) using a custom web user-interface built with Node-RED] (https://github.com/IBM/node-red-dsx-workflow) Journey, including demos, code, and more!
 
