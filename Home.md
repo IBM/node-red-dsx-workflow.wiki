@@ -69,7 +69,7 @@ From this journey, the developers will learn how to:
 * [Analytics](https://developer.ibm.com/code/technologies/analytics/): Analytics delivers the value of data for the enterprise.
 
 # Blog
-Title:Demonstrating the power of data science directly to business users
+###Title: Demonstrating the power of data science directly to business users
 
 Data scientists work on data, build analytical models that provide actionable insights that enables businesses to make strategic decisions. 
 
