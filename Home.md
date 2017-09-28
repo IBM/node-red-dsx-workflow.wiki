@@ -74,7 +74,7 @@ From this journey, the developers will learn how to:
 Data scientists work on data and build analytical models that provide actionable insights that enable businesses to make strategic decisions. 
 
 The benefits of the insights can be seen everywhere:
- - Analysis of shopping trends in the online retail business and recommend products to users.
+ - Analysis of shopping trends of users on online shopping platforms to recommend products to users.
  - Predict risk in an insurance business. 
  - Monitor asset health and predict equipment failures in the manufacturing plant. 
 
